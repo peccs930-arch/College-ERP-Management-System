@@ -1,0 +1,6 @@
+{
+  "name": "College ERP Management System",
+  "description": "A comprehensive College ERP Management System featuring student and faculty management, courses, attendance, timetables, examinations, result processing, fee collection, library, hostel, transport, and reports with role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
